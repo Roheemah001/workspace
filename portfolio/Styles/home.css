@@ -1,0 +1,49 @@
+*{
+    padding: 0;
+    margin: 0;
+
+}
+
+.navbar{
+     display: flex; 
+    padding: 25px 15px 25px 15px;
+    background-color:rgb(172, 133, 234);
+    text-align: center;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar a{
+    text-decoration: none;
+    color: black;
+    font-size: 40px;
+    padding: 20px;
+     
+}
+a{
+    border: hidden;
+}
+
+ol{
+    list-style-type: lower-roman;
+}
+p{
+    font-size: 60px;
+    text-align: left;
+    font-style: italic;
+}
+/*body{
+    background-image: url(C:/Users/LENOVO/Desktop/workspace/images/me.jpg);
+    background-repeat: repeat-x;
+    background-attachment: fixed;
+}*/
+#aboutme{
+    padding-top: 100px;
+    padding-bottom: 100px;
+    background-color:powderblue;
+}
+
+#contact{
+    padding-top: 100px;
+    padding-bottom: 100px;
+    background-color:blanchedalmond;
+}

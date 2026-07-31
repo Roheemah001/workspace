@@ -1,0 +1,29 @@
+/* navbar style */
+*{
+    padding: 0;
+    margin: 0;
+
+}
+
+.navbar{
+     display: flex; 
+    padding: 25px 15px 25px 15px;
+    background-color:rgb(172, 133, 234);
+    text-align: center;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar a{
+    text-decoration: overline underline;
+    color: black;
+    font-size: 20px;
+    padding: 20px;
+    padding-top: 60px; 
+}
+    /* text style*/
+p{
+    font-size: 20px;
+    text-align: left;
+    padding-top: 50px;
+    font-weight: bold;
+}

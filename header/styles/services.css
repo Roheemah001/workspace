@@ -1,0 +1,82 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+ background-color: rgb(192, 192, 128);
+}
+.head {
+    background-color: #000;
+    background-size: cover;
+    padding: 20px 20px 20px 20px;
+}
+.logo{
+    display: flex;
+    padding: 30px 80px ;
+    text-align: center;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.logo a{
+    text-decoration: none;
+    color: white;
+    font-size: 24px;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 20px;
+    
+}
+
+.work ul{
+    list-style: none;
+}
+.work li{
+          font-size: 20px;
+}
+.work h2{
+       text-align: center;
+}
+
+/*footer*/
+footer ul{
+    list-style: none;
+}
+.footersection{
+    
+    padding: 70px 30px 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.socialicons{
+    display: flex;
+    justify-content: center;
+
+
+}
+.socialicons a{
+    text-decoration: none;
+    padding: 10px;
+    background-color: rgb(192, 192, 128);
+    margin: 10px;
+    border-radius: 50%;
+}
+.socialicons a i{
+font-size: 2em;
+opacity: 0.8;
+color: #000;
+}
+.footnav{
+    margin: 30px 0px;
+}
+.footnav ul{
+    display: flex;
+    justify-content: center;
+}
+.footnav a{
+      text-decoration: none;
+      margin: 20px; 
+      color: black;
+      font-size: 1.3em;
+      opacity: 0.7;            
+}
